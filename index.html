@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title> 🔆 Weather App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="weather-app">
+
+        <!-- HEADER -->
+        <header class="header">
+
+            <div class="logo">
+                Weather
+            </div>
+
+            <div class="header-buttons">
+
+                <button id="locationBtn" title="Use my location">
+                    📍
+                </button>
+
+                <button id="refreshBtn" title="Refresh weather">
+                    ↻
+                </button>
+
+            </div>
+
+        </header>
+
+
+        <!-- SEARCH -->
+        <div class="search-area">
+
+            <div class="search-box">
+
+                <span class="search-icon">
+                    🔍
+                </span>
+
+                <input
+                    type="text"
+                    id="cityInput"
+                    placeholder="Search city..."
+                    autocomplete="off"
+                >
+
+                <button id="searchBtn">
+                    Search
+                </button>
+
+            </div>
+
+
+            <!-- CITY SUGGESTIONS -->
+            <div
+                id="suggestions"
+                class="suggestions"
+            ></div>
+
+        </div>
+
+
+        <!-- STATUS -->
+        <div
+            id="loading"
+            class="loading"
+        >
+            Getting weather...
+        </div>
+
+        <div
+            id="error"
+            class="error"
+        ></div>
+
+
+        <!-- WEATHER -->
+        <main id="weather">
+
+            <!-- CURRENT WEATHER -->
+
+            <section class="current">
+
+                <div class="location">
+
+                    <h1 id="city">
+                        Lagos
+                    </h1>
+
+                    <p id="date">
+                        Loading date...
+                    </p>
+
+                </div>
+
+
+                <div class="main-weather">
+
+                    <div
+                        id="weatherIcon"
+                        class="weather-icon"
+                    >
+                        ☀️
+                    </div>
+
+                    <div class="temperature">
+
+                        <span id="temperature">
+                            --
+                        </span>
+
+                        <span class="degree">
+                            °C
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <h2 id="condition">
+                    Loading...
+                </h2>
+
+            </section>
+
+
+            <!-- WEATHER DETAILS -->
+
+            <section class="details">
+
+                <div class="detail-card">
+
+                    <span class="detail-title">
+                        Feels Like
+                    </span>
+
+                    <strong id="feelsLike">
+                        --
+                    </strong>
+
+                </div>
+
+
+                <div class="detail-card">
+
+                    <span class="detail-title">
+                        Humidity
+                    </span>
+
+                    <strong id="humidity">
+                        --
+                    </strong>
+
+                </div>
+
+
+                <div class="detail-card">
+
+                    <span class="detail-title">
+                        Wind
+                    </span>
+
+                    <strong id="wind">
+                        --
+                    </strong>
+
+                </div>
+
+
+                <div class="detail-card">
+
+                    <span class="detail-title">
+                        Visibility
+                    </span>
+
+                    <strong id="visibility">
+                        --
+                    </strong>
+
+                </div>
+
+            </section>
+
+
+            <!-- FORECAST -->
+
+            <section class="forecast">
+
+                <div class="section-title">
+
+                    <h2>
+                        5-Day Forecast
+                    </h2>
+
+                </div>
+
+
+                <div
+                    id="forecastContainer"
+                    class="forecast-container"
+                ></div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
